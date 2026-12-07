@@ -8,7 +8,7 @@
 
 ## 🧠 About me
 
-- IT Officer. I administer Google Workspace and company networks.
+- IT Officer. 
 - I build small web apps that run in the browser: single-page HTML, Three.js, Firebase, and GitHub Pages.
 - Currently learning **Python** and **n8n** for AI-powered automation.
 

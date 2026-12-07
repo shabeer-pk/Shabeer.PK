@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #f8fafc; }
+      .label { font: 700 12px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; }
+      .chip-text { font: 600 15px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .chip { fill: #111827; stroke-width: 1.5; }
+      .row { opacity: 0; animation: fadeUp 0.6s ease-out forwards; }
+      .r1 { animation-delay: 0.2s; }
+      .r2 { animation-delay: 0.6s; }
+      .r3 { animation-delay: 1.0s; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(8px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="660" height="340" rx="16" fill="url(#bg)"/>
+  <text x="40" y="52" class="title">Tech Stack</text>
+
+  <g class="row r1">
+    <text x="40" y="104" class="label" fill="#f59e0b">LANGUAGES &amp; FRONTEND</text>
+    <rect x="40" y="112" width="77" height="40" rx="20" class="chip" stroke="#f59e0b"/>
+    <text x="56" y="138" class="chip-text">HTML5</text>
+    <rect x="133" y="112" width="68" height="40" rx="20" class="chip" stroke="#f59e0b"/>
+    <text x="149" y="138" class="chip-text">CSS3</text>
+    <rect x="217" y="112" width="122" height="40" rx="20" class="chip" stroke="#f59e0b"/>
+    <text x="233" y="138" class="chip-text">JavaScript</text>
+    <rect x="355" y="112" width="104" height="40" rx="20" class="chip" stroke="#f59e0b"/>
+    <text x="371" y="138" class="chip-text">Three.js</text>
+  </g>
+
+  <g class="row r2">
+    <text x="40" y="184" class="label" fill="#22c55e">BACKEND &amp; DATA</text>
+    <rect x="40" y="192" width="95" height="40" rx="20" class="chip" stroke="#22c55e"/>
+    <text x="56" y="218" class="chip-text">Node.js</text>
+    <rect x="151" y="192" width="86" height="40" rx="20" class="chip" stroke="#22c55e"/>
+    <text x="167" y="218" class="chip-text">Python</text>
+    <rect x="253" y="192" width="104" height="40" rx="20" class="chip" stroke="#22c55e"/>
+    <text x="269" y="218" class="chip-text">Firebase</text>
+    <rect x="373" y="192" width="59" height="40" rx="20" class="chip" stroke="#22c55e"/>
+    <text x="389" y="218" class="chip-text">n8n</text>
+  </g>
+
+  <g class="row r3">
+    <text x="40" y="264" class="label" fill="#a78bfa">CLOUD · AI · TOOLS</text>
+    <rect x="40" y="272" width="86" height="40" rx="20" class="chip" stroke="#a78bfa"/>
+    <text x="56" y="298" class="chip-text">Vercel</text>
+    <rect x="142" y="272" width="140" height="40" rx="20" class="chip" stroke="#a78bfa"/>
+    <text x="158" y="298" class="chip-text">GitHub Pages</text>
+    <rect x="298" y="272" width="176" height="40" rx="20" class="chip" stroke="#a78bfa"/>
+    <text x="314" y="298" class="chip-text">Google Workspace</text>
+    <rect x="490" y="272" width="113" height="40" rx="20" class="chip" stroke="#a78bfa"/>
+    <text x="506" y="298" class="chip-text">Claude AI</text>
+  </g>
+</svg>
